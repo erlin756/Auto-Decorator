@@ -1,0 +1,17 @@
+
+{
+  "geode": "v6.1.0",
+  "gd": {
+    "android": "2.2091"
+  },
+  "id": "erlin756.auto-decorator",
+  "name": "Auto Decorator",
+  "version": "v1.0.0",
+  "developer": "erlin756",
+  "description": "Automatic level decoration with selectable styles.",
+  "tags": [
+    "editor",
+    "utility",
+    "enhancement"
+  ]
+}
